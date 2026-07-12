@@ -23,7 +23,7 @@ const AdminLogin: React.FC<AdminLoginProps> = ({ onLoginSuccess, onBack }) => {
     try {
       if (isSupabase && supabase) {
         const { data, error: authError } = await supabase.auth.signInWithPassword({
-          email: 'admin@umarportfolio.com',
+          email: 'umar@umarr.com',
           password,
         });
 
